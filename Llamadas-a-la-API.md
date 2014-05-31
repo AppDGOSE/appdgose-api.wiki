@@ -180,7 +180,10 @@ Todos los campos `message` son para ser mostrados al usuario.
 ## DB no disponible
 ### Response
 - Content-type: `application/json`
+
+```json
 {
 	"status": "500",
 	"message": "Internal Server Error"
 }
+```
