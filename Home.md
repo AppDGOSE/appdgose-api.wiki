@@ -31,3 +31,5 @@
       * [Flujo Normal de Eventos](https://github.com/AppDGOSE/appdgose-api/wiki/Casos-de-Uso#flujo-normal-de-eventos-4)
       * [Flujo Alternativo de Eventos](https://github.com/AppDGOSE/appdgose-api/wiki/Casos-de-Uso#flujo-alternativo-de-eventos-4)
       * [Flujo Excepcional de Eventos](https://github.com/AppDGOSE/appdgose-api/wiki/Casos-de-Uso#flujo-excepcional-de-eventos-4)
+
+5. [Llamadas a la API](https://github.com/AppDGOSE/appdgose-api/wiki/Llamadas-a-la-API)
