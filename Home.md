@@ -1,6 +1,6 @@
 # Indice
 
-1. [Ambiente de Desarrollo](AppDGOSE/appdgose-api/wiki/Ambiente-de-desarrollo-API)
+1. [Ambiente de Desarrollo](https://github.com/AppDGOSE/appdgose-api/wiki/Ambiente-de-desarrollo-API)
 
 2. [Diagrama de Componentes](AppDGOSE/appdgose-api/wiki/Diagrama-de-Componentes)
    * [Diagrama General](https://github.com/AppDGOSE/appdgose-api/wiki/Diagrama-de-Componentes#diagrama-general)
