@@ -117,3 +117,31 @@ disponibles para el Becario entro del sistema.
 | Actor | Sistema |
 |-------|---------|
 | Se envía un ```GET``` a la dirección ```/payments/``` | El sistema no logra establecer una conexión con la DB y envía el JSON ```{"status": "500", "message": "Internal Server Error"}``` |
+
+### Caso de Uso: **Query Events**
+##### Actores: Becario 
+![](https://raw.githubusercontent.com/AppDGOSE/appdgose-api/master/doc/Query_Events.png)
+
+##### Descripción
+El propósito del caso de uso Query Events es el de proveer al usuario un lugar propicio y 
+específico para que el Becario pueda obtener los eventos más recientes que la DGOSE tiene 
+registrados. 
+
+##### Precondiciones
+Haber hecho uso del caso de uso Sign in, y con esto, estar haciendo uso de las herramientas 
+disponibles para el Becario entro del sistema. 
+
+##### Poscondiciones
+
+##### Flujo normal de eventos
+| Actor | Sistema |
+|-------|---------|
+| Se envía un ```GET``` a la dirección ```/events/``` | El sistema regresa el JSON ```{"status":"200", "message":"events feed", "events": [{ "title":"lorem ipsum", "abstract":"lorem ipsum dolor sit amet...", "date":{"start":"", "end":"", "day" :"", "hour": ""}, "place":{"name":"name of the place", "location": ""}, "url":"", "alias" : "", "email":"event@server.com"}, ...]}``` |
+
+##### Flujo alternativo de eventos
+Este flujo no se puede dar en esta implementación.
+
+##### Flujo excepcional de eventos
+| Actor | Sistema |
+|-------|---------|
+| Se envía un ```GET``` a la dirección ```/events/``` | El sistema no logra establecer una conexión con la DB y envía el JSON ```{"status": "500", "message": "Internal Server Error"}``` |
