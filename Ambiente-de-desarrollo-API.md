@@ -2,7 +2,7 @@
 
 |Tipo de herramienta            | Nombre        | Versión |
 --------------------------------|---------------|---------|
-| Marco de trabajo (Framework:) | Ruby on Rails | 4.0.3   | 
+| Marco de trabajo (Framework)  | Ruby on Rails | 4.0.3   | 
 | Lenguaje de Programación      | Ruby          | 2.1     |
 | Manejador de Base de Datos    | Postgresql    | -       |
 | Servidor de Aplicaciones      | Heroku        | -       |  
