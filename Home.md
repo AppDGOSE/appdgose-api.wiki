@@ -10,9 +10,11 @@
 
 3. [Diagrama de Clases](https://github.com/AppDGOSE/appdgose-api/wiki/Diagrama-de-Clases)
 
-4. [Llamadas a la API](https://github.com/AppDGOSE/appdgose-api/wiki/Llamadas-a-la-API)
+4. [Diagrama Entidad Relación (Desactualizado)](https://github.com/AppDGOSE/appdgose-api/wiki/Diagrama-Entidad-Relaci%C3%B3n-(Desactualizado))
 
-5. [Casos de Uso](https://github.com/AppDGOSE/appdgose-api/wiki/Casos-de-Uso)
+5. [Llamadas a la API](https://github.com/AppDGOSE/appdgose-api/wiki/Llamadas-a-la-API)
+
+6. [Casos de Uso](https://github.com/AppDGOSE/appdgose-api/wiki/Casos-de-Uso)
    * [Sign In](https://github.com/AppDGOSE/appdgose-api/wiki/Casos-de-Uso#caso-de-uso-sign-in)
       * [Flujo Normal de Eventos](https://github.com/AppDGOSE/appdgose-api/wiki/Casos-de-Uso#flujo-normal-de-eventos)
       * [Flujo Alternativo de Eventos](https://github.com/AppDGOSE/appdgose-api/wiki/Casos-de-Uso#flujo-alternativo-de-eventos)
