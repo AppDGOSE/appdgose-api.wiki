@@ -2,8 +2,8 @@
 ![](https://raw.githubusercontent.com/AppDGOSE/appdgose-api/master/doc/Casos_de_Uso%20General.png)
 
 ## Casos de Uso Detallados
-A continuación se presentara el detalle de cada uno de los casos de usos descritos en el 
-diagram de casos de uso general. El formato de los __Request__ y __Response__ se explican a detalle en [Llamadas a la API](/AppDGOSE/appdgose-api/wiki/Llamadas-a-la-API)
+A continuación se presentara en detalle de cada uno de los casos de usos descritos en el 
+diagrama de casos de uso general. Si deseas un versión más corta de los __Request__ y __Response__ revisa [Llamadas a la API](/AppDGOSE/appdgose-api/wiki/Llamadas-a-la-API)
 
 ### Caso de Uso: **Sign In**
 ##### Actores: Becario 
@@ -23,14 +23,42 @@ posteriores.
 ##### Flujo normal de eventos  
 | Actor | Sistema |
 |-------|---------|
-| Se envía un _request_ para iniciar sesión, con datos correctos | El sistema verifica los datos, y regresa un JSON como respuesta, de ahora en adelante el usuario estará identificado en la API via HTTP |
+| Se envía un ```GET``` para iniciar sesión con el JSON ```{"user":{"account_number":"123456789","password":"contraseña"}}``` a la dirección ```/users/sign_in/```  | El sistema verifica los datos, y regresa el siguiente JSON ```{"status": "200", "message":"Autentificación correcta","user": { "last_login":"2014-01-01 00:00:00 +0500" }}``` |
  
 ##### Flujo alternativo de eventos
 | Actor | Sistema |
 |-------|---------|
-| Se envía un _request_ para iniciar sesión, los datos no existen en la DB | El sistema se da cuenta que no existe el _usuario_ y regresa un JSON con el formato correspondiente |
+| Se envía un ```GET``` para iniciar sesión con el JSON ```{"user":{"account_number":"123456789","password":"contraseña"}}``` a la dirección ``/users/sign_in/``; los datos no existen en la DB | El sistema se da cuenta que no existe el _usuario_ y regresa el JSON ```{"status": "401", "message":"Credenciales inválidas"}``` |
 
 ##### Flujo excepcional de eventos
 | Actor | Sistema |
 |-------|---------|
-| Se envía un _request_ para iniciar sesión | El sistema falla al intentar comunicarse con la DB y regresa el JSON correspondiente junto con el status HTTP correspondiente |
+| Se envía un ```GET``` para iniciar sesión con el JSON ```{"user":{"account_number":"123456789","password":"contraseña"}}``` a la dirección ``/users/sign_in/``; no se establece una conexión con la DB | El sistema falla al intentar comunicarse con la DB y regresa el JSON ```{"status": "500","message": "Internal Server Error"}``` |
+
+### Caso de Uso: **Sign Out**
+##### Actores: Becario 
+![](https://raw.githubusercontent.com/AppDGOSE/appdgose-api/master/doc/Sign_out.png)
+
+##### Descripción 
+El propósito del caso de uso Sign out, es el de proveer al usuario un lugar propicio y específico 
+para salir de su cuenta de Becario. 
+##### Precondiciones 
+Haber hecho uso del caso Sign in, y con esto, estar haciendo uso de las herramientas 
+disponibles para el Becario entro del sistema. 
+##### Poscondiciones 
+Tener la garantía de haber salido satisfactoriamente del sistema y haber cerrado su sesión. 
+
+##### Flujo normal de eventos
+| Actor | Sistema |
+|-------|---------|
+| Se envía un ```DELETE``` con dirección ```/users/sign_out``` | El sistema regresa el JSON ```{"status": "200", "message":"Sesión cerrada"}``` |
+
+##### Flujo alternativo de eventos
+| Actor | Sistema |
+|-------|---------|
+| Se envía un ```DELETE``` con dirección ```/users/sign_out``` | El sistema no encuentra una sesión activa y regresa el JSON ```{"status": "200", "message": "No se pudo cerrar sesión"}``` |
+
+##### Flujo excepcional de eventos
+| Actor | Sistema |
+|-------|---------|
+| Se envía un ```DELETE``` con dirección ```/users/sign_out``` | El sistema no logra establecer una conexión con la DB y envía el JSON ```{"status": "500", "message": "Internal Server Error"}``` |
