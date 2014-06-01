@@ -1,5 +1,3 @@
-## Ambiente de desarrollo API
-
 ### Especificación del ambiente de implementación 
 
 |Tipo de herramienta            | Nombre        | Versión |
