@@ -62,3 +62,28 @@ Tener la garantía de haber salido satisfactoriamente del sistema y haber cerrad
 | Actor | Sistema |
 |-------|---------|
 | Se envía un ```DELETE``` con dirección ```/users/sign_out``` | El sistema no logra establecer una conexión con la DB y envía el JSON ```{"status": "500", "message": "Internal Server Error"}``` |
+
+### Caso de Uso: **Query User Info**
+##### Actores: Becario
+![](https://raw.githubusercontent.com/AppDGOSE/appdgose-api/master/doc/Query%20User%20Info.png)
+
+##### Descripción 
+El propósito del caso de uso Query User Info es el de proveer al usuario un lugar propicio y 
+específico para que el Becario pueda ver los datos que la DGOSE tiene registrados sobre él. 
+##### Precondiciones 
+Haber hecho uso del caso de uso Sign in, y con esto, estar haciendo uso de las herramientas 
+disponibles para el Becario entro del sistema. 
+##### Poscondiciones
+##### Flujo normal de eventos
+| Actor | Sistema |
+|-------|---------|
+| Se envía un ```GET``` a la dirección ```/profile/``` | El sistema regresa el JSON ```{"status": "200", "message": "profile found", "profile": {"student_number": "123456789", "name":"Jhon Doh", "email":{"unam":"user@unam.mx" ,"com":"user@example.com"}, "curp":"KLHFAS880621H00", "phone": {"direct": "1234567890", "mobile": "5512345678"},"school": "School name", "major": "Major","scholarship": {"name": "Lorem ipsum", "status":"Status"},"current_cycle": "2012-1"}}``` |
+##### Flujo alternativo de eventos
+| Actor | Sistema |
+|-------|---------|
+| Se envía un ```GET``` a la dirección ```/profile/``` | El sistema no encuentra el perfil del becario y regresa el JSON ```{ "status": "404", "message": "No se encuentró el perfil"}``` |
+
+##### Flujo excepcional de eventos
+| Actor | Sistema |
+|-------|---------|
+| Se envía un ```GET``` a la dirección ```/profile/``` | El sistema no logra establecer una conexión con la DB y envía el JSON ```{"status": "500", "message": "Internal Server Error"}``` |
