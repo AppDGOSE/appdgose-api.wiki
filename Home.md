@@ -27,3 +27,7 @@
       * [Flujo Normal de Eventos](https://github.com/AppDGOSE/appdgose-api/wiki/Casos-de-Uso#flujo-normal-de-eventos-3)
       * [Flujo Alternativo de Eventos](https://github.com/AppDGOSE/appdgose-api/wiki/Casos-de-Uso#flujo-alternativo-de-eventos-3)
       * [Flujo Excepcional de Eventos](https://github.com/AppDGOSE/appdgose-api/wiki/Casos-de-Uso#flujo-excepcional-de-eventos-3)
+   * [Query Events](https://github.com/AppDGOSE/appdgose-api/wiki/Casos-de-Uso#caso-de-uso-query-events)
+      * [Flujo Normal de Eventos](https://github.com/AppDGOSE/appdgose-api/wiki/Casos-de-Uso#flujo-normal-de-eventos-4)
+      * [Flujo Alternativo de Eventos](https://github.com/AppDGOSE/appdgose-api/wiki/Casos-de-Uso#flujo-alternativo-de-eventos-4)
+      * [Flujo Excepcional de Eventos](https://github.com/AppDGOSE/appdgose-api/wiki/Casos-de-Uso#flujo-excepcional-de-eventos-4)
