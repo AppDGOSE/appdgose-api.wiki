@@ -1,0 +1,1 @@
+![Diagrama de Clases](https://raw.githubusercontent.com/AppDGOSE/appdgose-api/master/doc/diagrama_de_clases_v1.2.png)
