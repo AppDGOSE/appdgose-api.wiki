@@ -8,7 +8,7 @@
    * [Comunicación Servidor <-> Cliente](https://github.com/AppDGOSE/appdgose-api/wiki/Diagrama-de-Componentes#comunicaci%C3%B3n-entre-la-api-heroku-y-el-cliente)
    * [Componentes básicos de cualquier cliente](https://github.com/AppDGOSE/appdgose-api/wiki/Diagrama-de-Componentes#componentes-b%C3%A1sicos-de-todo-cliente)
 
-3. [Diagrama de Clases](https://github.com/AppDGOSE/appdgose-api/wiki/Casos-de-Uso#diagrama-general-de-casos-de-uso)
+3. [Diagrama de Clases](https://github.com/AppDGOSE/appdgose-api/wiki/Diagrama-de-Clases)
 
 4. [Casos de Uso](https://github.com/AppDGOSE/appdgose-api/wiki/Casos-de-Uso)
    * [Sign In](https://github.com/AppDGOSE/appdgose-api/wiki/Casos-de-Uso#caso-de-uso-sign-in)
