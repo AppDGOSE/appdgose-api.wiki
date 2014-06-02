@@ -1,1 +1,1 @@
-![](https://raw.githubusercontent.com/AppDGOSE/appdgose-api/master/doc/modelo_relacional_v2.0.jpg)
+![](https://raw.githubusercontent.com/AppDGOSE/appdgose-api/master/doc/entity-relational-diagram.png)
