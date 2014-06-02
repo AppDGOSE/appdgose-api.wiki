@@ -10,7 +10,7 @@
 
 3. [Diagrama de Clases](https://github.com/AppDGOSE/appdgose-api/wiki/Diagrama-de-Clases)
 
-4. [Diagrama Entidad Relación (Desactualizado)](https://github.com/AppDGOSE/appdgose-api/wiki/Diagrama-Entidad-Relaci%C3%B3n-(Desactualizado))
+4. [Diagrama Entidad Relación](https://github.com/AppDGOSE/appdgose-api/wiki/Diagrama-Entidad-Relaci%C3%B3n)
 
 5. [Llamadas a la API](https://github.com/AppDGOSE/appdgose-api/wiki/Llamadas-a-la-API)
 
