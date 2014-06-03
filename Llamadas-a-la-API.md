@@ -160,9 +160,7 @@ Todos los campos `message` son para ser mostrados al usuario.
             "abstract":"lorem ipsum dolor sit amet...",
             "date":{
                 "start":"",
-                "end":"",
-				"day" :"",
-				"hour": ""
+                "end":""
             },
             "place":{
                 "name":"name of the place",
