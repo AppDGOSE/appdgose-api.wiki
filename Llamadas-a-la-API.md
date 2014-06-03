@@ -103,7 +103,7 @@ Todos los campos `message` son para ser mostrados al usuario.
 ```json
 {
 	"status": "404",
-    "message": "No se encuentró el perfil"
+    "message": "No se encontró el perfil"
 }
 ```
 
@@ -138,7 +138,7 @@ Todos los campos `message` son para ser mostrados al usuario.
 ```json
 {
 	"status": "404",
-    "message": "No se encuentraró el registro de los pagos"
+    "message": "No se encontró el registro de los pagos"
 }
 ```
 
