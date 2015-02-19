@@ -78,7 +78,7 @@ disponibles para el Becario entro del sistema.
 ##### Flujo normal de eventos
 | Actor | Sistema |
 |-------|---------|
-| Se envía un ```GET``` a la dirección ```/profile/``` | El sistema regresa el JSON ```{"status": "200", "message": "profile found", "profile": {"student_number": "123456789", "name":"Jhon Doh", "email":{"unam":"user@unam.mx" ,"com":"user@example.com"}, "curp":"KLHFAS880621H00", "phone": {"direct": "1234567890", "mobile": "5512345678"},"school": "School name", "major": "Major","scholarship": {"name": "Lorem ipsum", "status":"Status"},"current_cycle": "2012-1"}}``` |
+| Se envía un ```GET``` a la dirección ```/profile/``` | El sistema regresa el JSON ```{"status": "200", "message": "profile found", "profile": {"student_number": "123456789", "name":"Jhon Doh", "email":{"unam":"user@unam.mx" ,"com":"user@example.com"}, "curp":"KLHFAS880621H00", "phone": {"direct": "1234567890", "mobile": "5512345678"},"school": "School name", "major": "Major","scholarship": {"name": "Lorem ipsum", "status":"Status"},"current_cycle": "2012-1"}, "bank": {"name": "Lorem ipsum", "account": "102938098a91212"}}``` |
 
 ##### Flujo alternativo de eventos
 | Actor | Sistema |
