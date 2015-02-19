@@ -106,7 +106,7 @@ disponibles para el Becario entro del sistema.
 ##### Flujo normal de eventos
 | Actor | Sistema |
 |-------|---------|
-| Se envía un ```GET``` a la dirección ```/payments/``` |  El sistema regresa el JSON ```{"status": "200", "message": "payments calendar", "payments": "bank": {"name": "Lorem ipsum", "account":" 1111222233334444"}, "calendar": [{"month": "Enero", "amount": "0", "done": "2 de febrero", "status": "Status"}, {"month":"Febrero", "amount": "0", "done":"1 de marzo", "status":"Status"}, ... , {"month": "Diciembre", "amount": "0", "done": "25 de diciembre", "status": "Status"}]}``` |
+| Se envía un ```GET``` a la dirección ```/payments/``` |  El sistema regresa el JSON ```{"status": "200", "message": "payments calendar", "payments": {"calendar": [{"month": "Enero", "amount": "0", "done": "2 de febrero", "status": "Status"}, {"month":"Febrero", "amount": "0", "done":"1 de marzo", "status":"Status"}, ... , {"month": "Diciembre", "amount": "0", "done": "25 de diciembre", "status": "Status"}]}``` |
 
 ##### Flujo alternativo de eventos
 | Actor | Sistema |
