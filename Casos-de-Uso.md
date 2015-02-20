@@ -23,7 +23,7 @@ posteriores.
 ##### Flujo normal de eventos  
 | Actor | Sistema |
 |-------|---------|
-| Se envía un ```GET``` para iniciar sesión con el JSON ```{"user":{"account_number":"123456789","password":"contraseña"}}``` a la dirección ```/users/sign_in/```  | El sistema verifica los datos, y regresa el siguiente JSON ```{"status": "200", "message":"Autentificación correcta","user": { "last_login":"2014-01-01 00:00:00 +0500" }}``` |
+| Se envía un ```GET``` para iniciar sesión con el JSON ```{"user":{"account_number":"123456789","password":"contraseña"}}``` a la dirección ```/users/sign_in/```  | El sistema verifica los datos, y regresa el siguiente JSON ```{"status": "200", "message":"Autentificación correcta","user": { "last_login":"2014-01-01 00:00:00 +0500" , "new_events" : false}}``` |
  
 ##### Flujo alternativo de eventos
 | Actor | Sistema |
