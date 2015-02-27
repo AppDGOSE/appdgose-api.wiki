@@ -26,6 +26,7 @@ Todos los campos `message` son para ser mostrados al usuario.
         "message":"Autentificación correcta",
         "user": {
             "last_login":"2014-01-01 00:00:00 +0500"
+            "new_events": false/true
         }
     }
 ```
@@ -49,7 +50,7 @@ Todos los campos `message` son para ser mostrados al usuario.
 
 ```json
 {
-	"status": "200",
+    "status": "200",
     "message":"Sesión cerrada"
 }
 ```
@@ -172,6 +173,20 @@ Todos los campos `message` son para ser mostrados al usuario.
         },
         ...
     ]
+}
+```
+
+## Request
+- URL: `/events/seen`
+- Method: `POST`
+
+### Response
+- Content-Type: `application/json`
+
+```json
+{
+    "status":"200",
+    "message":"events updated"
 }
 ```
 
